@@ -1,0 +1,10 @@
+id      = "integrations-cookbook"
+title   = "Integration cookbook (14 vendors)"
+intent  = ["gateway", "setup"]
+surface = "mac"
+proves  = "The breadth answer to 'do you support our gateway?'. Runnable examples for LiteLLM, Portkey, Kong, Apigee, Cloud Run, APIM and n8n, plus IDE hook scripts."
+
+[demo]
+beats = [
+  "Cursor, Windsurf, Cline, Codex and Claude Code hooks are drop-in shell scripts",
+]
