@@ -5,6 +5,7 @@ surface = "mac"
 proves  = "The breadth answer to 'do you support our gateway?'. Runnable examples for LiteLLM, Portkey, Kong, Apigee, Cloud Run, APIM and n8n, plus IDE hook scripts."
 
 [demo]
+runbook = "CLAUDE.md"
 beats = [
   "Cursor, Windsurf, Cline, Codex and Claude Code hooks are drop-in shell scripts",
 ]
